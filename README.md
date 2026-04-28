@@ -10,6 +10,10 @@ I build trading platforms and contribute to open-source developer tools.
 - **AI tooling** -- MCP servers, agent infrastructure, developer workflows
 - **Open source** -- active contributor to [Model Context Protocol](https://github.com/modelcontextprotocol/python-sdk) (Anthropic)
 
+### Projects
+
+- **[mcp-sysmon](https://github.com/dragogargo/mcp-sysmon)** -- MCP server for system monitoring. Ask Claude about CPU, memory, disk, network, and processes.
+
 ### Open source contributions
 
 | Project | PR | What |
