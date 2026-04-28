@@ -2,13 +2,12 @@
 
 Software developer and researcher based in Dubai.
 
-I build trading platforms, reverse engineer protocols, and contribute to open-source developer tools.
+I build trading platforms and contribute to open-source developer tools.
 
 ### What I work on
 
 - **Trading systems** -- matching engines, copy trading, crypto/forex platforms (Go, React)
 - **AI tooling** -- MCP servers, agent infrastructure, developer workflows
-- **Reverse engineering** -- protocol analysis, binary research, security tooling
 - **Open source** -- active contributor to [Model Context Protocol](https://github.com/modelcontextprotocol/python-sdk) (Anthropic)
 
 ### Open source contributions
